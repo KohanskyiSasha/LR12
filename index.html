@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport">
+    <title>LR12</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Словник</h2>
+        
+        <div class="difficulty-selector">
+            <h3>Оберіть рівень складності:</h3>
+            <div class="difficulty-buttons">
+                <button class="difficulty-btn" data-level="easy">Легкий</button>
+                <button class="difficulty-btn" data-level="medium">Середній</button>
+                <button class="difficulty-btn" data-level="hard">Складний</button>
+            </div>
+        </div>
+
+        <div id="game-interface" style="display: none;">
+            <div id="card" class="card">Завантаження...</div>
+            <input type="text" id="input" placeholder="Введи переклад">
+            <div id="message" class="message"></div>
+            <button id="check">Перевірити</button>
+            <div id="step" class="step">Слово 1 з 10</div>
+            <div id="stats" class="stats">
+                Вірно: <span id="correct">0</span> | Невірно: <span id="wrong">0</span>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h3>Результат</h3>
+            <p>Правильних відповідей: <span id="m-correct">0</span> з <span id="m-total">0</span></p>
+            <p>Неправильних відповідей: <span id="m-wrong">0</span></p>
+            <p>Успішність: <span id="percent">0%</span></p>
+            <p id="level"></p>
+            <button id="close">Закрити</button>
+        </div>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
